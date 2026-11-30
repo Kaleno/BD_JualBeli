@@ -1,7 +1,7 @@
-# Blueprint Proyek: Sistem Informasi POS & Inventaris Toko (KasToko Web)
+# Blueprint Proyek: Sistem Informasi POS & Inventaris Toko (RBP Kasir)
 
 ## 1. Ringkasan Proyek
-* **Nama Proyek:** KasToko Web (Tugas Mata Kuliah Basis Data)
+* **Nama Proyek:** RBP Kasir (Tugas Mata Kuliah Basis Data)
 * **Tema:** Jual Beli (Point of Sale & Manajemen Stok)
 * **Tech Stack:** Laravel 11+, MySQL (Laragon), Blade Template, Bootstrap 5 / Tailwind CSS (via CDN agar cepat tanpa ribet build Node.js berlebih), Alpine.js / Vanilla JS (untuk interaksi keranjang kasir).
 * **Aktor / Pengguna:** Single User (`Owner` / Pemilik Toko) menggunakan sistem autentikasi standar Laravel (Login & Logout, tanpa fitur registrasi publik).

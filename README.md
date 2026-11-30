@@ -1,4 +1,4 @@
-# BD_JualBeli (KasToko Web)
+# BD_JualBeli (RBP Kasir)
 
 Tugas Basis Data — aplikasi POS & inventaris toko (Laravel + MySQL).
 

@@ -11,7 +11,7 @@
 <div class="card card-soft mx-auto" style="max-width: 480px;">
     <div class="card-body">
         <div class="text-center mb-3">
-            <div class="fw-bold fs-4" style="color:#0f766e">KasToko</div>
+            <div class="fw-bold fs-4" style="color:#0f766e">RBP Kasir</div>
             <div class="text-muted small">Struk Penjualan</div>
         </div>
 

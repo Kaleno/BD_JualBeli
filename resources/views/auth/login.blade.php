@@ -6,7 +6,7 @@
 <div class="card login-card">
     <div class="card-body p-4 p-md-5">
         <div class="text-center mb-4">
-            <div class="brand">KasToko</div>
+            <div class="brand">RBP Kasir</div>
             <p class="text-muted mb-0">Masuk ke sistem POS & inventaris</p>
         </div>
 

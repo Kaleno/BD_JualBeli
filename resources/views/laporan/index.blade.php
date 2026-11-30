@@ -23,7 +23,7 @@
 </div>
 
 <div class="print-only-header d-none">
-    <h2 class="h4">Laporan Penjualan KasToko</h2>
+    <h2 class="h4">Laporan Penjualan RBP Kasir</h2>
     <p>Periode: {{ \Illuminate\Support\Carbon::parse($tanggalAwal)->format('d/m/Y') }}
         — {{ \Illuminate\Support\Carbon::parse($tanggalAkhir)->format('d/m/Y') }}</p>
 </div>
